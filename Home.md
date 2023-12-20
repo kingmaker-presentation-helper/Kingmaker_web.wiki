@@ -8,7 +8,7 @@
 
 ## Page Guides
 
-# Main Page
+### Main Page
 
 <img src="https://github.com/kingmaker-presentation-helper/Kingmaker_web/assets/57437648/e9dc33ff-5e6e-4917-a850-43af28913ced">
 
@@ -25,7 +25,7 @@
 5) In _Check Results_, enter the session key and click _Check Practice Results_ to go to the question page.
 
 
-# Preparation Page
+### Preparation Page
 
 
 <img src="https://github.com/kingmaker-presentation-helper/Kingmaker_web/assets/57437648/3817a8b3-3764-4e83-bbf2-ef424814b9bb">
@@ -39,7 +39,7 @@
 4) Click the _Start Practice_ button to generate a session key and save the entered information. Then proceed to the practice page.
 
 
-# Practice Page
+### Practice Page
 
 <img src="https://github.com/kingmaker-presentation-helper/Kingmaker_web/assets/57437648/c4d2d54e-8ee6-4b29-bf7f-4a28029c7a91">
 
@@ -52,7 +52,7 @@
 3) Click _End Practice_ to receive a session key for result checking and return to the main page.
 
 
-# Question Page
+### Question Page
 
 <img src="https://github.com/kingmaker-presentation-helper/Kingmaker_web/assets/57437648/a6ebd375-8bde-4cca-ad9e-8edefedbe981">
 
@@ -61,7 +61,7 @@
 2) Cursor through questions one by one as if receiving them during a presentation.
 
 
-# Analysis Page
+### Analysis Page
 
 <img src="https://github.com/kingmaker-presentation-helper/Kingmaker_web/assets/57437648/18b02842-6e52-425a-8745-13e7002f1bd8">
 
